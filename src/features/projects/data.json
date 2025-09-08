@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "project-1",
+    "title": "Project 1",
+    "description": "A web app built with React and Node.js.",
+    "techStack": ["React", "Node.js", "MongoDB"],
+    "links": {
+      "demo": "https://example.com/demo",
+      "repo": "https://github.com/yourusername/project-1",
+      "live": "https://project1.example.com",
+      "dashboard": ""
+    }
+  },
+  {
+    "slug": "project-2",
+    "title": "Data Dashboard",
+    "description": "Interactive dashboard for data analysis using Python and D3.js.",
+    "techStack": ["Python", "D3.js", "FastAPI"],
+    "links": {
+      "demo": "",
+      "repo": "https://github.com/yourusername/project-2",
+      "live": "",
+      "dashboard": "https://dashboard.example.com"
+    }
+  }
+]
